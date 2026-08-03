@@ -1,7 +1,6 @@
 # Intuitive Illustration of the P/A Ontology
 
-In the P/A ontology, particles behave somewhat like tiny billiard balls. *(only in the realm of actuality.
-Please don’t dismiss the analogy yet; the deeper structure becomes clear once modal futures and actualization are introduced.*
+In the P/A ontology, particles behave somewhat like tiny billiard balls. *Please don’t dismiss the analogy yet; the deeper structure becomes clear once modal futures and actualization are introduced.*
 
 They move, collide, and exchange conserved quantities such as momentum.  
 But unlike classical billiard balls, their physical properties are not fully determined between interactions.
