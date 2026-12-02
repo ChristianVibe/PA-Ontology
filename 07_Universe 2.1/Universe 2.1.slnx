@@ -1,9 +1,0 @@
-<Solution>
-  <Project Path="BellsTest/BellsTest.csproj" Id="8fabf805-f8a1-45f8-b09d-39034ae53383" />
-  <Project Path="DCQE/DCQE.csproj" Id="37a7d887-13df-4045-b324-2aed954d7726" />
-  <Project Path="DoubleSlitExperiment/DoubleSlitExperiment.csproj" Id="2daf3c5d-3c8e-4ec4-b01b-195e3c809003" />
-  <Project Path="Ghz/Ghz.csproj" Id="0825b4e3-dd04-42d7-a4ac-03cdff4aa707" />
-  <Project Path="Photoelectric Effect/Photoelectric Effect.csproj" Id="d7a6b182-fdcc-43a5-a6e8-e69ffee4e16d" />
-  <Project Path="Schrodinger's Cat/Schrodinger's Cat.csproj" Id="817aa5f8-714d-488a-992d-4f6c6db67ef0" />
-  <Project Path="Universe 2.1/Universe 2.1.csproj" />
-</Solution>
