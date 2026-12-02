@@ -3,8 +3,8 @@ public static class Program {
     public static void Main() {
         var rnd = new Random(42);
         var universe = new Universe(rnd) {
-            CanRaysInteract = Matches,
-            CanRaysInteract = Matches
+            CanEntitiesInteract = CanEntitiesInteract,
+            CanRaysInteract = CanRaysInteract
         };
         universe.OnActualize += OnActualization;
         var lattice = new Lattice(5);
@@ -44,13 +44,13 @@ public static class Program {
         }
     }
 
-    private static bool Matches(Entity a, Entity b) => (a, b) switch {
+    private static bool CanEntitiesInteract(Entity a, Entity b) => (a, b) switch {
         (Photon, Lattice) => true,
         (Photon, Electron) => true,
         _ => false
     };
 
-    private static bool Matches(Entity entity1, Ray ray1, Entity entity2, Ray ray2) {
+    private static bool CanRaysInteract(Entity entity1, Ray ray1, Entity entity2, Ray ray2) {
         if (entity1 is Photon photon && ray1 is Ray<Photon.Future> photonRay && photonRay.Future == Photon.Future.Interact) {
             if (ray2 is Ray<Lattice.Future> latticeRay) {
                 if (latticeRay.Future == Lattice.Future.Reflect || latticeRay.Future == Lattice.Future.Heat) {
